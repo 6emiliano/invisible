@@ -21,60 +21,6 @@
     <!-- Capa de fondo decorativo -->
     <div class="bg-layer"></div>
 
-    <div class="santa-container">
-        <div class="santa-svg-wrap">
-            <svg class="santa-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-                <defs>
-                    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
-                        <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
-                    </linearGradient>
-                    <linearGradient id="beltGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" style="stop-color:#111827;stop-opacity:1" />
-                        <stop offset="50%" style="stop-color:#374151;stop-opacity:1" />
-                        <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
-                    </linearGradient>
-                    <filter id="santaShadow" x="-20%" y="-20%" width="140%" height="140%">
-                        <feGaussianBlur stdDeviation="12" result="blur"/>
-                        <feMerge>
-                            <feMergeNode in="blur"/>
-                            <feMergeNode in="SourceGraphic"/>
-                        </feMerge>
-                    </filter>
-                </defs>
-                <!-- Cinturón -->
-                <rect x="140" y="175" width="120" height="22" rx="11" fill="url(#beltGrad)"/>
-                <circle cx="200" cy="186" r="16" fill="#fbbf24" filter="url(#santaShadow)"/>
-                <!-- Cuerpo / traje -->
-                <path d="M 130 190 Q 130 320 200 330 Q 270 320 270 190 Z" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
-                <!-- Mangas -->
-                <path d="M 110 200 Q 80 220 80 260 Q 80 300 110 320" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
-                <path d="M 290 200 Q 320 220 320 260 Q 320 300 290 320" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
-                <!-- Guantes -->
-                <circle cx="110" cy="325" r="14" fill="#fff" opacity="0.95"/>
-                <circle cx="290" cy="325" r="14" fill="#fff" opacity="0.95"/>
-                <!-- Cabeza -->
-                <circle cx="200" cy="130" r="42" fill="#fcd3a2"/>
-                <!-- Barba -->
-                <path d="M 165 150 Q 200 180 235 150 Q 230 190 200 210 Q 170 190 165 150 Z" fill="#fff" opacity="0.95"/>
-                <!-- Sombrero -->
-                <path d="M 150 110 Q 200 60 250 110 L 255 140 L 145 140 Z" fill="#ef4444"/>
-                <rect x="145" y="130" width="110" height="16" fill="#fff"/>
-                <circle cx="250" cy="110" r="10" fill="#fff"/>
-                <!-- Cara -->
-                <circle cx="188" cy="124" r="4" fill="#d97706"/>
-                <circle cx="212" cy="124" r="4" fill="#d97706"/>
-                <path d="M 193 138 Q 200 142 207 138" stroke="#b45309" stroke-width="2.5" fill="none"/>
-                <!-- Mejillas -->
-                <circle cx="178" cy="134" r="6" fill="#fda4af" opacity="0.7"/>
-                <circle cx="222" cy="134" r="6" fill="#fda4af" opacity="0.7"/>
-                <!-- Cinturón hebilla detalles -->
-                <rect x="192" y="177" width="16" height="18" rx="3" fill="#fbbf24"/>
-            </svg>
-            <div class="santa-glow"></div>
-        </div>
-    </div>
-
     <div class="snow-container">
         <div class="snowflake">❅</div>
         <div class="snowflake">❆</div>
@@ -91,109 +37,107 @@
 
     <div class="container">
         <div class="row justify-content-center align-items-center min-vh-100 position-relative z-3">
-            <div class="col-md-7 col-lg-6">
-                <div class="login-card">
-                    <!-- Header con logo -->
-                    <div class="text-center mb-5">
-                        <div class="logo-container">
-                            <div class="logo-badge">
-                                <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                                    <defs>
-                                        <linearGradient id="giftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                            <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
-                                            <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
-                                            <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:1" />
-                                        </linearGradient>
-                                        <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-                                            <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
-                                            <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
-                                        </linearGradient>
-                                        <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-                                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-                                            <feMerge>
-                                                <feMergeNode in="coloredBlur"/>
-                                                <feMergeNode in="SourceGraphic"/>
-                                            </feMerge>
-                                        </filter>
-                                    </defs>
-                                    <!-- Caja del regalo -->
-                                    <rect x="55" y="70" width="90" height="70" rx="8" fill="url(#giftGrad)" filter="url(#glow)"/>
-                                    <!-- Tapa del regalo -->
-                                    <rect x="45" y="55" width="110" height="20" rx="4" fill="url(#giftGrad)" filter="url(#glow)"/>
-                                    <!-- Lazo vertical -->
-                                    <rect x="95" y="30" width="10" height="120" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
-                                    <!-- Lazo horizontal -->
-                                    <rect x="30" y="80" width="140" height="10" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
-                                    <!-- Moño centro -->
-                                    <circle cx="100" cy="85" r="14" fill="url(#ribbonGrad)" filter="url(#glow)"/>
-                                    <!-- Estrellas alrededor -->
-                                    <path d="M 100 20 L 103 28 L 112 29 L 105 35 L 108 43 L 100 38 L 92 43 L 95 35 L 88 29 L 97 28 Z" fill="#fbbf24" filter="url(#glow)"/>
-                                    <path d="M 25 150 L 28 158 L 37 159 L 30 165 L 33 173 L 26 168 L 19 173 L 22 165 L 15 159 L 24 158 Z" fill="#fbbf24" filter="url(#glow)"/>
-                                    <path d="M 175 150 L 172 158 L 163 159 L 170 165 L 167 173 L 174 168 L 181 173 L 178 165 L 185 159 L 176 158 Z" fill="#fbbf24" filter="url(#glow)"/>
-                                </svg>
-                                <div class="logo-glow"></div>
-                            </div>
-                            <div class="logo-text">
-                                <h1 class="display-4 fw-bold">Amigo Invisible</h1>
-                                <p class="lead text-muted">Navidad 2026</p>
-                            </div>
+            <div class="col-md-9 col-lg-8">
+                <!-- Imagen principal - Cuerpo de la app -->
+                <div class="main-image">
+                    <img src="57551.jpg" alt="Amigo Invisible 2026" class="main-img">
+                    <div class="img-glow"></div>
+                </div>
+
+                <!-- Header con logo sobre la imagen -->
+                <div class="logo-overlay">
+                    <div class="logo-container">
+                        <div class="logo-badge">
+                            <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <linearGradient id="giftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+                                        <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:1" />
+                                    </linearGradient>
+                                    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+                                    </linearGradient>
+                                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                        <feMerge>
+                                            <feMergeNode in="coloredBlur"/>
+                                            <feMergeNode in="SourceGraphic"/>
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <rect x="55" y="70" width="90" height="70" rx="8" fill="url(#giftGrad)" filter="url(#glow)"/>
+                                <rect x="45" y="55" width="110" height="20" rx="4" fill="url(#giftGrad)" filter="url(#glow)"/>
+                                <rect x="95" y="30" width="10" height="120" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                <rect x="30" y="80" width="140" height="10" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                <circle cx="100" cy="85" r="14" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                <path d="M 100 20 L 103 28 L 112 29 L 105 35 L 108 43 L 100 38 L 92 43 L 95 35 L 88 29 L 97 28 Z" fill="#fbbf24" filter="url(#glow)"/>
+                                <path d="M 25 150 L 28 158 L 37 159 L 30 165 L 33 173 L 26 168 L 19 173 L 22 165 L 15 159 L 24 158 Z" fill="#fbbf24" filter="url(#glow)"/>
+                                <path d="M 175 150 L 172 158 L 163 159 L 170 165 L 167 173 L 174 168 L 181 173 L 178 165 L 185 159 L 176 158 Z" fill="#fbbf24" filter="url(#glow)"/>
+                            </svg>
+                            <div class="logo-glow"></div>
+                        </div>
+                        <div class="logo-text">
+                            <h1 class="display-4 fw-bold">Amigo Invisible</h1>
+                            <p class="lead text-muted">Navidad 2026</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="alertContainer"></div>
+
+                <form id="loginForm" class="needs-validation" novalidate>
+                    <div class="mb-4">
+                        <label for="username" class="form-label">
+                            <i class="fas fa-user"></i> Usuario
+                        </label>
+                        <div class="input-group has-icon">
+                            <span class="input-group-text bg-transparent border-0">
+                                <i class="fas fa-user"></i>
+                            </span>
+                            <input
+                                type="text"
+                                class="form-control form-control-lg"
+                                id="username"
+                                placeholder="Ingresa tu nombre"
+                                required
+                                autocomplete="off"
+                            >
                         </div>
                     </div>
 
-                    <div id="alertContainer"></div>
-
-                    <form id="loginForm" class="needs-validation" novalidate>
-                        <div class="mb-4">
-                            <label for="username" class="form-label">
-                                <i class="fas fa-user"></i> Usuario
-                            </label>
-                            <div class="input-group has-icon">
-                                <span class="input-group-text bg-transparent border-0">
-                                    <i class="fas fa-user"></i>
-                                </span>
-                                <input
-                                    type="text"
-                                    class="form-control form-control-lg"
-                                    id="username"
-                                    placeholder="Ingresa tu nombre"
-                                    required
-                                    autocomplete="off"
-                                >
-                            </div>
+                    <div class="mb-4">
+                        <label for="password" class="form-label">
+                            <i class="fas fa-lock"></i> Contraseña (4 dígitos)
+                        </label>
+                        <div class="input-group has-icon">
+                            <span class="input-group-text bg-transparent border-0">
+                                <i class="fas fa-lock"></i>
+                            </span>
+                            <input
+                                type="password"
+                                class="form-control form-control-lg"
+                                id="password"
+                                placeholder="****"
+                                maxlength="4"
+                                pattern="[0-9]{4}"
+                                required
+                                autocomplete="off"
+                            >
                         </div>
-
-                        <div class="mb-4">
-                            <label for="password" class="form-label">
-                                <i class="fas fa-lock"></i> Contraseña (4 dígitos)
-                            </label>
-                            <div class="input-group has-icon">
-                                <span class="input-group-text bg-transparent border-0">
-                                    <i class="fas fa-lock"></i>
-                                </span>
-                                <input
-                                    type="password"
-                                    class="form-control form-control-lg"
-                                    id="password"
-                                    placeholder="****"
-                                    maxlength="4"
-                                    pattern="[0-9]{4}"
-                                    required
-                                    autocomplete="off"
-                                >
-                            </div>
-                        </div>
-
-                        <button type="submit" class="btn btn-christmas btn-lg w-100 mb-3">
-                            <i class="fas fa-sign-in-alt"></i> Descubrir mi Amigo Invisible
-                        </button>
-                    </form>
-
-                    <div class="text-center mt-4">
-                        <small class="text-muted">
-                            <i class="fas fa-info-circle"></i>
-                            Ingresa con tu nombre en minúsculas y tu contraseña de 4 dígitos
-                        </small>
                     </div>
+
+                    <button type="submit" class="btn btn-christmas btn-lg w-100 mb-3">
+                        <i class="fas fa-sign-in-alt"></i> Descubrir mi Amigo Invisible
+                    </button>
+                </form>
+
+                <div class="text-center mt-4">
+                    <small class="text-muted">
+                        <i class="fas fa-info-circle"></i>
+                        Ingresa con tu nombre en minúsculas y tu contraseña de 4 dígitos
+                    </small>
                 </div>
             </div>
         </div>

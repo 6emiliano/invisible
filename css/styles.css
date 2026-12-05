@@ -1,18 +1,18 @@
 /* ============================================================
-   Amigo Invisible 2026 — Diseño oscuro premium con Papá Noel
+   Amigo Invisible 2026 — Cuerpo principal con imagen 57551.jpg
    ============================================================ */
 
-/* ---------- Variables de paleta oscuro ---------- */
+/* ---------- Variables de paleta ---------- */
 :root {
     /* Fondos oscuros en capas */
     --bg-base: #050508;
     --bg-deep: #020204;
-    --bg-card: rgba(18, 18, 24, 0.85);
+    --bg-card: rgba(18, 18, 24, 0.82);
     --bg-card-hover: rgba(26, 26, 36, 0.9);
     --bg-input: rgba(12, 12, 18, 0.7);
     --bg-glass: rgba(255, 255, 255, 0.03);
 
-    /* Colores de marca */
+    /* Colores de marca — acordes a la imagen (rojo traje, dorado, blanco) */
     --brand-red: #ef4444;
     --brand-red-dark: #b91c1c;
     --brand-red-glow: rgba(239, 68, 68, 0.35);
@@ -85,58 +85,6 @@ body {
         radial-gradient(circle at 80% 70%, rgba(0, 60, 30, 0.2) 0%, transparent 45%),
         radial-gradient(circle at 50% 10%, rgba(30, 20, 0, 0.15) 0%, transparent 40%);
     background-attachment: fixed;
-}
-
-/* ---------- Papá Noel (ilustrado en SVG) ---------- */
-.santa-container {
-    position: fixed;
-    top: 45%;
-    left: -80px;
-    z-index: 5;
-    pointer-events: none;
-    animation: santaFloat 8s ease-in-out infinite;
-    filter: drop-shadow(0 20px 60px rgba(0, 0, 0, 0.4));
-}
-
-.santa-svg-wrap {
-    width: 220px;
-    height: 220px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.santa-svg {
-    width: 100%;
-    height: 100%;
-    animation: santaBounce 4s ease-in-out infinite;
-}
-
-.santa-glow {
-    position: absolute;
-    top: 50%; left: 50%;
-    width: 340px; height: 340px;
-    background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
-    transform: translate(-50%, -50%);
-    border-radius: 50%;
-    animation: santaPulse 5s ease-in-out infinite;
-    pointer-events: none;
-    z-index: -1;
-}
-
-@keyframes santaFloat {
-    0%, 100% { transform: translate(-50%, -50%) translateY(0); }
-    50% { transform: translate(-50%, -50%) translateY(-20px); }
-}
-
-@keyframes santaBounce {
-    0%, 100% { transform: rotate(-2deg); }
-    50% { transform: rotate(2deg); }
-}
-
-@keyframes santaPulse {
-    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
-    50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.15; }
 }
 
 /* ---------- Nieve ---------- */
@@ -222,6 +170,116 @@ body {
     z-index: 10;
 }
 
+.row {
+    z-index: 10;
+}
+
+/* ---------- Imagen principal — Cuerpo de la app ---------- */
+.main-image {
+    position: relative;
+    width: 100%;
+    height: 640px;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    border: 1px solid var(--border);
+    margin-bottom: 2rem;
+    background: var(--bg-deep);
+}
+
+.main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.img-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle at 50% 50%,
+        rgba(251, 191, 36, 0.12) 0%,
+        rgba(239, 68, 68, 0.06) 40%,
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+/* ---------- Logo sobre la imagen ---------- */
+.logo-overlay {
+    position: absolute;
+    top: 2rem;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    padding: 0 1rem;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.logo-badge {
+    position: relative;
+    width: 110px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-svg {
+    width: 100%;
+    height: 100%;
+    animation: logoFloat 6s ease-in-out infinite;
+    filter: drop-shadow(0 12px 30px rgba(239, 68, 68, 0.3));
+}
+
+.logo-glow {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 150px; height: 150px;
+    background: radial-gradient(circle, rgba(239, 68, 68, 0.2) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    animation: logoPulse 5s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+.logo-text h1 {
+    margin: 0;
+    font-size: 1.9rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.logo-text p {
+    margin: 0.5rem 0 0;
+    color: var(--text-secondary);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+@keyframes logoFloat {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-10px) scale(1.03); }
+}
+
+@keyframes logoPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
+    50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.15; }
+}
+
 /* ---------- Tarjeta de login con profundidad ---------- */
 .login-card {
     background: var(--bg-card);
@@ -292,71 +350,6 @@ body {
 @keyframes cardShine {
     0% { left: -130%; }
     100% { left: 220%; }
-}
-
-/* ---------- Logo animado ---------- */
-.logo-container {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1.25rem;
-    margin-bottom: 2rem;
-}
-
-.logo-badge {
-    position: relative;
-    width: 110px;
-    height: 110px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.logo-svg {
-    width: 100%;
-    height: 100%;
-    animation: logoFloat 6s ease-in-out infinite;
-    filter: drop-shadow(0 12px 30px rgba(239, 68, 68, 0.3));
-}
-
-.logo-glow {
-    position: absolute;
-    top: 50%; left: 50%;
-    width: 150px; height: 150px;
-    background: radial-gradient(circle, rgba(239, 68, 68, 0.2) 0%, transparent 70%);
-    transform: translate(-50%, -50%);
-    border-radius: 50%;
-    animation: logoPulse 5s ease-in-out infinite;
-    pointer-events: none;
-    z-index: -1;
-}
-
-.logo-text h1 {
-    margin: 0;
-    font-size: 1.9rem;
-    font-weight: 800;
-    letter-spacing: -0.01em;
-    background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-}
-
-.logo-text p {
-    margin: 0.5rem 0 0;
-    color: var(--text-secondary);
-    font-size: 1rem;
-    font-weight: 400;
-}
-
-@keyframes logoFloat {
-    0%, 100% { transform: translateY(0) scale(1); }
-    50% { transform: translateY(-10px) scale(1.03); }
-}
-
-@keyframes logoPulse {
-    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
-    50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.15; }
 }
 
 /* ---------- Formulario ---------- */
@@ -677,13 +670,13 @@ body {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
-    .santa-container {
-        width: 200px;
-        height: 200px;
-        top: 30%;
+    .main-image {
+        height: 420px;
+        margin-bottom: 1.5rem;
+        border-radius: var(--radius-lg);
     }
-    .santa-glow {
-        width: 260px; height: 260px;
+    .logo-overlay {
+        top: 1rem;
     }
     .login-card, .result-card {
         padding: 2.75rem 1.75rem;
@@ -699,14 +692,13 @@ body {
 }
 
 @media (max-width: 480px) {
-    .santa-container {
-        width: 160px;
-        height: 160px;
-        top: 25%;
+    .main-image {
+        height: 320px;
+        border-radius: var(--radius-md);
     }
-    .santa-glow {
-        width: 220px; height: 220px;
-    }
+    .logo-badge { width: 80px; height: 80px; }
+    .logo-text h1 { font-size: 1.35rem; }
+    .logo-text p { font-size: 0.9rem; }
     .btn-christmas, .btn-reveal { padding: 0.95rem 1.75rem; font-size: 0.95rem; }
     .gift-box { width: 125px; height: 125px; }
     .gift-box .gift-lid { font-size: 3.6rem; }
