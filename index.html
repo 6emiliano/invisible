@@ -38,9 +38,49 @@
             <div class="col-md-6 col-lg-5">
                 <div class="login-card">
                     <div class="text-center mb-4">
-                        <i class="fas fa-gifts gift-icon"></i>
-                        <h1 class="display-4 fw-bold text-christmas">🎄 Amigo Invisible</h1>
-                        <p class="lead text-muted">Navidad 2026</p>
+                        <div class="logo-container">
+                            <div class="logo-badge">
+                                <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="giftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#b91c1c;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#7f1d1d;stop-opacity:1" />
+                                        </linearGradient>
+                                        <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#d97706;stop-opacity:1" />
+                                        </linearGradient>
+                                        <filter id="glow">
+                                            <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+                                            <feMerge>
+                                                <feMergeNode in="coloredBlur"/>
+                                                <feMergeNode in="SourceGraphic"/>
+                                            </feMerge>
+                                        </filter>
+                                    </defs>
+                                    <!-- Caja del regalo -->
+                                    <rect x="55" y="70" width="90" height="70" rx="8" fill="url(#giftGrad)" filter="url(#glow)"/>
+                                    <!-- Tapa del regalo -->
+                                    <rect x="45" y="55" width="110" height="20" rx="4" fill="url(#giftGrad)" filter="url(#glow)"/>
+                                    <!-- Lazo vertical -->
+                                    <rect x="95" y="30" width="10" height="120" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                    <!-- Lazo horizontal -->
+                                    <rect x="30" y="80" width="140" height="10" rx="5" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                    <!-- Moño centro -->
+                                    <circle cx="100" cy="85" r="14" fill="url(#ribbonGrad)" filter="url(#glow)"/>
+                                    <!-- Estrellas alrededor -->
+                                    <path d="M 100 20 L 103 28 L 112 29 L 105 35 L 108 43 L 100 38 L 92 43 L 95 35 L 88 29 L 97 28 Z" fill="#fbbf24" filter="url(#glow)"/>
+                                    <path d="M 25 150 L 28 158 L 37 159 L 30 165 L 33 173 L 26 168 L 19 173 L 22 165 L 15 159 L 24 158 Z" fill="#fbbf24" filter="url(#glow)"/>
+                                    <path d="M 175 150 L 172 158 L 163 159 L 170 165 L 167 173 L 174 168 L 181 173 L 178 165 L 185 159 L 176 158 Z" fill="#fbbf24" filter="url(#glow)"/>
+                                </svg>
+                                <div class="logo-glow"></div>
+                            </div>
+                            <div class="logo-text">
+                                <h1 class="display-4 fw-bold text-christmas mb-2">Amigo Invisible</h1>
+                                <p class="lead text-muted">Navidad 2026</p>
+                            </div>
+                        </div>
                     </div>
 
                     <div id="alertContainer"></div>
