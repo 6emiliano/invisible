@@ -90,18 +90,17 @@ body {
 /* ---------- Papá Noel (ilustrado en SVG) ---------- */
 .santa-container {
     position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    z-index: 2;
+    top: 45%;
+    left: -80px;
+    z-index: 5;
     pointer-events: none;
-    animation: santaFloat 7s ease-in-out infinite;
-    filter: drop-shadow(0 20px 60px rgba(0, 0, 0, 0.5));
+    animation: santaFloat 8s ease-in-out infinite;
+    filter: drop-shadow(0 20px 60px rgba(0, 0, 0, 0.4));
 }
 
 .santa-svg-wrap {
-    width: 260px;
-    height: 260px;
+    width: 220px;
+    height: 220px;
     display: flex;
     align-items: center;
     justify-content: center;
