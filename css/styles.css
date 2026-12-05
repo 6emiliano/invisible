@@ -1,5 +1,5 @@
 /* ============================================================
-   Amigo Invisible 2026 — Diseño oscuro premium (landing mejorada)
+   Amigo Invisible 2026 — Diseño oscuro premium con Papá Noel
    ============================================================ */
 
 /* ---------- Variables de paleta oscuro ---------- */
@@ -87,6 +87,59 @@ body {
     background-attachment: fixed;
 }
 
+/* ---------- Papá Noel (ilustrado en SVG) ---------- */
+.santa-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    pointer-events: none;
+    animation: santaFloat 7s ease-in-out infinite;
+    filter: drop-shadow(0 20px 60px rgba(0, 0, 0, 0.5));
+}
+
+.santa-svg-wrap {
+    width: 260px;
+    height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.santa-svg {
+    width: 100%;
+    height: 100%;
+    animation: santaBounce 4s ease-in-out infinite;
+}
+
+.santa-glow {
+    position: absolute;
+    top: 50%; left: 50%;
+    width: 340px; height: 340px;
+    background: radial-gradient(circle, rgba(239, 68, 68, 0.15) 0%, transparent 70%);
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    animation: santaPulse 5s ease-in-out infinite;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes santaFloat {
+    0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+    50% { transform: translate(-50%, -50%) translateY(-20px); }
+}
+
+@keyframes santaBounce {
+    0%, 100% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+}
+
+@keyframes santaPulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.4; }
+    50% { transform: translate(-50%, -50%) scale(1.15); opacity: 0.15; }
+}
+
 /* ---------- Nieve ---------- */
 .snow-container {
     position: fixed;
@@ -95,7 +148,7 @@ body {
     width: 100%;
     height: 100%;
     pointer-events: none;
-    z-index: 1;
+    z-index: 3;
     overflow: hidden;
 }
 
@@ -135,7 +188,7 @@ body {
     width: 100%;
     height: 100%;
     pointer-events: none;
-    z-index: 1;
+    z-index: 3;
 }
 
 .star {
@@ -625,6 +678,14 @@ body {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 768px) {
+    .santa-container {
+        width: 200px;
+        height: 200px;
+        top: 30%;
+    }
+    .santa-glow {
+        width: 260px; height: 260px;
+    }
     .login-card, .result-card {
         padding: 2.75rem 1.75rem;
         margin: 1rem;
@@ -639,6 +700,14 @@ body {
 }
 
 @media (max-width: 480px) {
+    .santa-container {
+        width: 160px;
+        height: 160px;
+        top: 25%;
+    }
+    .santa-glow {
+        width: 220px; height: 220px;
+    }
     .btn-christmas, .btn-reveal { padding: 0.95rem 1.75rem; font-size: 0.95rem; }
     .gift-box { width: 125px; height: 125px; }
     .gift-box .gift-lid { font-size: 3.6rem; }

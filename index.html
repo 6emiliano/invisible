@@ -21,6 +21,60 @@
     <!-- Capa de fondo decorativo -->
     <div class="bg-layer"></div>
 
+    <div class="santa-container">
+        <div class="santa-svg-wrap">
+            <svg class="santa-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ef4444;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#b91c1c;stop-opacity:1" />
+                    </linearGradient>
+                    <linearGradient id="beltGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#111827;stop-opacity:1" />
+                        <stop offset="50%" style="stop-color:#374151;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#111827;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="santaShadow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="12" result="blur"/>
+                        <feMerge>
+                            <feMergeNode in="blur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <!-- Cinturón -->
+                <rect x="140" y="175" width="120" height="22" rx="11" fill="url(#beltGrad)"/>
+                <circle cx="200" cy="186" r="16" fill="#fbbf24" filter="url(#santaShadow)"/>
+                <!-- Cuerpo / traje -->
+                <path d="M 130 190 Q 130 320 200 330 Q 270 320 270 190 Z" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
+                <!-- Mangas -->
+                <path d="M 110 200 Q 80 220 80 260 Q 80 300 110 320" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
+                <path d="M 290 200 Q 320 220 320 260 Q 320 300 290 320" fill="url(#suitGrad)" filter="url(#santaShadow)"/>
+                <!-- Guantes -->
+                <circle cx="110" cy="325" r="14" fill="#fff" opacity="0.95"/>
+                <circle cx="290" cy="325" r="14" fill="#fff" opacity="0.95"/>
+                <!-- Cabeza -->
+                <circle cx="200" cy="130" r="42" fill="#fcd3a2"/>
+                <!-- Barba -->
+                <path d="M 165 150 Q 200 180 235 150 Q 230 190 200 210 Q 170 190 165 150 Z" fill="#fff" opacity="0.95"/>
+                <!-- Sombrero -->
+                <path d="M 150 110 Q 200 60 250 110 L 255 140 L 145 140 Z" fill="#ef4444"/>
+                <rect x="145" y="130" width="110" height="16" fill="#fff"/>
+                <circle cx="250" cy="110" r="10" fill="#fff"/>
+                <!-- Cara -->
+                <circle cx="188" cy="124" r="4" fill="#d97706"/>
+                <circle cx="212" cy="124" r="4" fill="#d97706"/>
+                <path d="M 193 138 Q 200 142 207 138" stroke="#b45309" stroke-width="2.5" fill="none"/>
+                <!-- Mejillas -->
+                <circle cx="178" cy="134" r="6" fill="#fda4af" opacity="0.7"/>
+                <circle cx="222" cy="134" r="6" fill="#fda4af" opacity="0.7"/>
+                <!-- Cinturón hebilla detalles -->
+                <rect x="192" y="177" width="16" height="18" rx="3" fill="#fbbf24"/>
+            </svg>
+            <div class="santa-glow"></div>
+        </div>
+    </div>
+
     <div class="snow-container">
         <div class="snowflake">❅</div>
         <div class="snowflake">❆</div>
