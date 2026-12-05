@@ -1,4 +1,4 @@
-# 🎄 Amigo Invisible 2025
+# 🎄 Amigo Invisible 2026
 
 Aplicación web para sorteo de Amigo Invisible familiar con restricciones de familia.
 
@@ -108,4 +108,4 @@ Disfruta del intercambio de regalos y mantén el secreto hasta el día del event
 
 ---
 
-**Creado con ❤️ para la familia en Navidad 2025**
+**Creado con ❤️ para la familia en Navidad 2026**

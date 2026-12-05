@@ -103,5 +103,5 @@ function regenerarSorteo(seed = null) {
 }
 
 // Para regenerar con una semilla específica (año, por ejemplo):
-// regenerarSorteo(2025);
+// regenerarSorteo(2026);
 */

@@ -1,4 +1,4 @@
-/* Estilos personalizados para Regalo Secreto Navideño 2025 */
+/* Estilos personalizados para Regalo Secreto Navideño 2026 */
 
 :root {
     --christmas-red: #e63946;
@@ -21,7 +21,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 50%, #52b788 100%);
+    background: linear-gradient(135deg, #14532d 0%, #1d6f42 40%, #2d6a4f 70%, #52b788 100%);
     font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     min-height: 100vh;
     position: relative;

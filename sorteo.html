@@ -23,7 +23,12 @@
         <div class="snowflake">❆</div>
         <div class="snowflake">❅</div>
         <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
+        <div class="snowflake">❅</div>
+        <div class="snowflake">❆</div>
     </div>
+    <div class="stars-container"></div>
 
     <div class="container">
         <div class="row justify-content-center align-items-center min-vh-100">
@@ -123,6 +128,23 @@
                 }, 1000);
             });
         }
+    </script>
+
+    <!-- Estrellas animadas de fondo -->
+    <script>
+        (function() {
+            const container = document.querySelector('.stars-container');
+            const starCount = 35;
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.className = 'star';
+                star.style.left = Math.random() * 100 + '%';
+                star.style.top = Math.random() * 100 + '%';
+                star.style.animationDelay = (Math.random() * 2) + 's';
+                star.style.opacity = (0.3 + Math.random() * 0.7);
+                container.appendChild(star);
+            }
+        })();
     </script>
 
     <!-- Bootstrap 5 JS -->

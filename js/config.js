@@ -1,5 +1,5 @@
 // Configuración de usuarios, familias y sorteo
-// Amigo Invisible 2025
+// Amigo Invisible 2026
 
 const USERS = {
     // Familia Hermann
@@ -30,19 +30,20 @@ const FAMILIES = {
 // NOTA: Este sorteo fue generado respetando las reglas:
 // - Nadie se regala a sí mismo
 // - Nadie regala a miembros de su propia familia
+// Sorteo 2026: inter-familia (Hermann <-> Vazquez), sin cruzados (A->B y B->A) y sin repetir 2025.
 const SORTEO_RESULTS = {
-    'raul': 'emiliano',
-    'ana': 'maira',
-    'juan': 'claudio',
-    'claudia': 'viviana',
-    'nicolas': 'victor',
-    'romina': 'lara',
-    'emiliano': 'raul',
-    'maira': 'ana',
-    'claudio': 'juan',
-    'viviana': 'claudia',
-    'victor': 'nicolas',
-    'lara': 'romina'
+    'raul': 'viviana',
+    'ana': 'claudio',
+    'juan': 'victor',
+    'claudia': 'lara',
+    'nicolas': 'maira',
+    'romina': 'emiliano',
+    'emiliano': 'ana',
+    'maira': 'claudia',
+    'claudio': 'raul',
+    'viviana': 'nicolas',
+    'victor': 'romina',
+    'lara': 'juan'
 };
 
 // Exportar para uso en otros módulos
