@@ -195,7 +195,7 @@ body {
 .logo-overlay {
     position: relative;
     z-index: 10;
-    margin-top: 3rem;
+    margin-top: 5rem;
     margin-bottom: 3rem;
 }
 
@@ -257,10 +257,19 @@ body {
 }
 
 .logo-text p {
-    margin: 0.5rem 0 0;
+    margin: 0.75rem 0 0;
     color: var(--text-secondary);
     font-size: 1rem;
     font-weight: 400;
+}
+
+.subtitle {
+    font-weight: 500;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    color: #fbbf24 !important;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.5));
 }
 
 @keyframes logoFloat {
