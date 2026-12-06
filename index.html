@@ -18,8 +18,10 @@
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Capa de fondo decorativo -->
-    <div class="bg-layer"></div>
+    <!-- Imagen de fondo fija — Papá Noel (57551.jpg) -->
+    <div class="bg-app"></div>
+    <!-- Overlay oscuro para que todo el contenido y las letras se vean sobre la imagen -->
+    <div class="bg-overlay"></div>
 
     <div class="snow-container">
         <div class="snowflake">❅</div>
@@ -35,17 +37,11 @@
     </div>
     <div class="stars-container"></div>
 
-    <div class="container">
-        <div class="row justify-content-center align-items-center min-vh-100 position-relative z-3">
+    <div class="container position-relative z-3">
+        <div class="row justify-content-center align-items-center min-vh-100">
             <div class="col-md-9 col-lg-8">
-                <!-- Imagen principal - Cuerpo de la app -->
-                <div class="main-image">
-                    <img src="57551.jpg" alt="Amigo Invisible 2026" class="main-img">
-                    <div class="img-glow"></div>
-                </div>
-
-                <!-- Header con logo sobre la imagen -->
-                <div class="logo-overlay">
+                <!-- Logo centrado sobre el fondo -->
+                <div class="logo-overlay text-center mb-4">
                     <div class="logo-container">
                         <div class="logo-badge">
                             <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
@@ -80,7 +76,7 @@
                         </div>
                         <div class="logo-text">
                             <h1 class="display-4 fw-bold">Amigo Invisible</h1>
-                            <p class="lead text-muted">Navidad 2026</p>
+                            <p class="lead text-light">Navidad 2026</p>
                         </div>
                     </div>
                 </div>
@@ -134,7 +130,7 @@
                 </form>
 
                 <div class="text-center mt-4">
-                    <small class="text-muted">
+                    <small class="text-light">
                         <i class="fas fa-info-circle"></i>
                         Ingresa con tu nombre en minúsculas y tu contraseña de 4 dígitos
                     </small>
